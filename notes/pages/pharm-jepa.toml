@@ -1,0 +1,22 @@
+title = "Pharm-JEPA"
+category = "Computational biology · Predictive modeling"
+status = "Early research · Unpublished"
+art = "fork.svg"
+question = "Did the treatment change the trajectory, or did the trajectory prompt treatment?"
+why = "A clinician might act precisely because a patient is deteriorating. A model that learns who receives treatment can predict what follows quite well while getting the direction of the treatment effect wrong."
+example = "Imagine a fictional recovery score where higher is better. One person starts at 4 and receives treatment. Another starts at 8 and receives none. Their circumstances already differ before the decision."
+method = "The question about an effect compares two possible outcomes for the same person at the same time. We can observe only one. A difference between two groups can also reflect the reasons clinicians selected a treatment."
+equation = "Individual effect = Y(treated) − Y(untreated)"
+explanation = "Pharm-JEPA separates a slowly changing representation of severity from faster physiology. A predictor estimates the change in physiology given the current state, an action and elapsed time. The research plan uses drug mechanisms to help transfer to unfamiliar drugs. Separating the representations alone cannot establish causality."
+finding = "In preliminary simulations with a known effect, a simple comparison between treated and untreated groups got the direction wrong. Adjusting for observed state recovered the direction in that setup but underestimated the size."
+limit = "Prediction checks on synthetic data cannot validate real treatment effects. Unmeasured severity could still influence both the decision and the outcome. Transfer to held-out drugs remains an open test."
+reading = "Pharm-JEPA research proposal and November 2026 experiment notes, stages G1–G3. The research code is private."
+links = [
+ ["Hernán and Robins · Causal Inference: What If", "https://miguelhernan.org/whatifbook"],
+ ["ICU forecasting · Predicting a future event", "forecasting.html"]
+]
+[[figures]]
+id = "causal"
+label = "The missing trajectory"
+kind = "Fictional patients · Arbitrary score units"
+caption = "The treated person ends at 6 and the untreated person at 8. Their observed difference is −2. If the treated person would have ended at 3 without treatment, the effect for that person would instead be +3. The dashed path is an assumption."

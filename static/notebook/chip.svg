@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 158 124">
+ <defs>
+  <pattern id="shade" width="4" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><path d="M1 0V7" stroke="#655839" stroke-width=".72"/></pattern>
+  <path id="pins" d="M46 23V11h5v12m8 0V11h5v12m8 0V11h5v12m8 0V11h5v12m8 0V11h5v12" fill="#e4cc9b"/>
+ </defs>
+ <g fill="none" stroke="#4c3829" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" transform="translate(4 0) rotate(-11 75 62)">
+ <use href="#pins"/><use href="#pins" transform="rotate(90 75 62)"/><use href="#pins" transform="rotate(180 75 62)"/><use href="#pins" transform="rotate(270 75 62)"/>
+ <path d="M35 23 114 22 116 101 36 103Z" fill="#858454"/>
+ <path d="M36 24 114 22 116 101 36 103Z" fill="url(#shade)"/>
+ <path d="M42 29 109 28 110 94 42 96Z" fill="#e8d8af"/>
+ <circle cx="49" cy="35" r="2" fill="#713b35"/>
+ <path d="M51 53V46Q71 32 96 46V53M74 42V53M51 75V82Q71 93 96 82V75M74 85V75" stroke="#7d3831"/>
+ <path d="M46 57h13v13H46ZM68 57h13v13H68ZM90 57h13v13H90Z" fill="#9c5143"/>
+ <path d="M32 17 22 9M28 27 14 23M120 92l12 7M119 101l9 10"/>
+ </g>
+</svg>

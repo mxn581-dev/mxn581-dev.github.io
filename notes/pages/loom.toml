@@ -1,0 +1,22 @@
+title = "LOOM"
+category = "Language models on microcontrollers"
+status = "Research in progress · Unpublished draft"
+art = "chip.svg"
+question = "Which clues disappear when a model predicts several words at once?"
+why = "On a small chip, reading a model’s weights from flash can cost more than using them. If we could reuse each read across several positions, we might save work. But a word guessed early misses clues from words that haven’t been written yet."
+example = "Here is a language with just four sentences, each equally likely. Cover all but the first word of the first sentence. Which verbs could still end it? Reveal another word and count again."
+method = "Autoregressive decoding conditions each token on the tokens already generated. A single parallel pass over masked positions has a shared visible prefix. Later refinement passes can use newly revealed tokens."
+equation = "P(x₁,…,xₙ) = ∏ᵢ P(xᵢ | x₁,…,xᵢ₋₁)"
+explanation = "This chain rule is exact. In the toy language, “red” narrows four possible endings to two. “Fox” leaves one. LOOM varies the block width and also studies speculative decoding, where a cheap drafter proposes tokens and a target model checks them together."
+finding = "In my draft’s TinyStories experiments, wider blocks could reduce estimated cost, but generation quality suffered. Checking short proposals from an n-gram table was more promising for keeping the target distribution. A learned drafter could spend too much just proposing the next words."
+limit = "Quality and acceptance were evaluated offline. Chip cycles come from Arm Vela compiler estimates and a CPU cost model. Whether those savings survive on a board remains open."
+reading = "Minh Hieu Nguyen, Wide Passes on Narrow Chips: Diffusion and Speculative Decoding of Small Language Models on Microcontroller NPUs. December 2026 draft, revision 7. Research code is private."
+links = [
+ ["Arriola et al. · Block Diffusion", "https://arxiv.org/abs/2503.09573"],
+ ["Chen et al. · Accelerating Large Language Model Decoding with Speculative Sampling", "https://arxiv.org/abs/2302.01318"]
+]
+[[figures]]
+id = "tokens"
+label = "What can the last word see?"
+kind = "Toy vocabulary · No model run"
+caption = "After “The”, independent choices give 2 colors × 4 nouns × 4 verbs = 32 combinations. Four belong to the list. After “The red”, two of four fit. After “The red fox”, only “runs” remains. A sequential lookup always chooses from matching lines. These are counts in a toy language."

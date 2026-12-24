@@ -1,0 +1,29 @@
+title = "Multi-Horizon Organ Dysfunction Forecasting for Prognostic Enrichment in Critical Care"
+short = "ICU forecasting"
+category = "Critical care · Minh Hieu Nguyen and Joshua Pickard"
+status = "Manuscript in progress · Unpublished"
+art = "clock.svg"
+question = "If a trial opens enrollment now, how many people are likely to reach its endpoint by tomorrow?"
+why = "A prediction for the next six hours answers a different question from one for the next three days. A study needs a time window, an endpoint and a rule for deciding whom to enroll. Changing any one of them changes the count."
+example = "Consider a fictional ICU stay. A kidney dysfunction score is still below the study threshold of 2. At each checkpoint, use only the observations available so far and look forward from that moment."
+method = "We used six-hour checkpoints, six organ systems and twelve horizons from 6 to 72 hours. A separate LightGBM classifier for each organ and horizon estimates the chance of a recorded organ-specific SOFA score reaching 2 or more in the future window, given the history so far."
+equation = "Enrichment = PPV of model rule / PPV of comparison rule"
+explanation = "Positive predictive value (PPV) is the fraction of enrolled stays that reach the endpoint. The draft compares the first qualifying time per stay against simple screening rules at matched sensitivity. The toy cohort above uses one decision per stay and an all-stay baseline so the arithmetic is visible."
+finding = "In our preliminary retrospective analysis, strong ranking performance did not always translate into more events per enrollment at another hospital. A threshold chosen in one system could capture a different fraction of events elsewhere."
+limit = "The main evaluation requires a follow-up measurement. Missing observations can change which windows count. Prospective enrollment and the benefit of any treatment are separate questions. These examples are for teaching only."
+reading = "Minh Hieu Nguyen and Joshua Pickard. Multi-Horizon Organ Dysfunction Forecasting for Prognostic Enrichment in Critical Care. Manuscript in progress."
+links = [
+ ["FDA · Enrichment strategies for clinical trials", "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/enrichment-strategies-clinical-trials-support-approval-human-drugs-and-biological-products"],
+ ["Pharm-JEPA · What would have happened without treatment?", "pharm-jepa.html"]
+]
+[[figures]]
+id = "timeline"
+label = "One stay, three horizons"
+kind = "Fictional stay · Invented probabilities"
+caption = "For instance, the hour 6 forecast uses scores 0 and 1. Its bars cover windows ending at hours 12, 30 and 78. These windows overlap, so adding the probabilities would count some events more than once. The risks are invented for each history."
+[[figures]]
+id = "enroll"
+label = "Who gets a place in the trial?"
+kind = "Synthetic cohort · Separate example"
+intro = "Suppose 100 eligible stays come in four equal groups. Assume that their stated risks are correct. Raise the minimum risk for enrollment and watch both the frequency and the number of expected events."
+caption = "Enrolling everyone gives 20 expected events in 100 stays. Taking just the highest-risk group gives 10 in 25. The frequency doubles even though the expected count halves."

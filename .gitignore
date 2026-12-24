@@ -1,0 +1,15 @@
+# Generated output and local previews
+/site/
+/previews/
+*.zip
+__pycache__/
+*.pyc
+.env*
+*.pem
+*.key
+*.log
+*.swp
+.DS_Store
+# Only the reviewed CV belongs in this repository.
+*.pdf
+!/static/harry-nguyen-cv.pdf

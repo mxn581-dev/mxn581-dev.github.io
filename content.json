@@ -1,0 +1,194 @@
+{
+  "name": "Harry Nguyen",
+  "email": "mxn581@case.edu",
+  "github": "https://github.com/mxn581-dev",
+  "cv": "harry-nguyen-cv.pdf",
+  "bio": "I’m a biology undergraduate at Case Western Reserve University. I study what models can learn with limited data and computation.",
+  "interests": "I work on efficient machine learning, information theory, mathematical modeling, and computational biology.",
+  "example": "One project forecasts organ failure in sepsis.",
+  "aside": "I also like books, music, coffee, and Rust.",
+  "pages": {
+    "experience": {
+      "title": "Research experience",
+      "label": "Experience",
+      "sections": [
+        {
+          "heading": "Broad Institute of MIT and Harvard",
+          "items": [
+            {
+              "title": "Visiting Undergraduate Researcher",
+              "date": "September 2026 – present",
+              "text": "I’m designing a study that uses electronic health records to estimate how corticosteroids affect the course of organ failure in patients with sepsis."
+            },
+            {
+              "title": "Broad Summer Research Program Scholar",
+              "date": "June – August 2026",
+              "text": "I worked with Joshua Pickard on forecasting deterioration in six organ systems and using those forecasts to identify patients for sepsis trials."
+            }
+          ]
+        },
+        {
+          "heading": "Case Western Reserve University",
+          "items": [
+            {
+              "title": "Undergraduate Researcher · Datta Lab",
+              "date": "August 2025 – present",
+              "text": "I work on machine learning models that fit on microcontrollers and other small devices. I’m also interested in predicting how a patient’s condition might change in intensive care."
+            },
+            {
+              "title": "Undergraduate Research Assistant · Gonzalez-Vicente Lab",
+              "date": "August 2025 – November 2026",
+              "text": "I used single-nucleus RNA sequencing data to study changes in podocytes, the cells that help the kidney filter blood, as they become injured."
+            }
+          ]
+        },
+        {
+          "heading": "Cleveland Clinic · Lerner Research Institute",
+          "items": [
+            {
+              "title": "Undergraduate Research Assistant · Scott Lab",
+              "date": "October 2025 – May 2026",
+              "text": "I studied treatment resistance in osteosarcoma using the entropy of gene co-expression networks and tested how sensitive the scores were to changes in those networks."
+            }
+          ]
+        },
+        {
+          "heading": "National Institutes of Health (NIH)",
+          "items": [
+            {
+              "title": "Incoming Summer Internship Program Scholar",
+              "date": "May – August 2027 · upcoming appointment",
+              "text": "Epithelial Systems Biology Lab, National Heart, Lung, and Blood Institute, with Dr. Mark Knepper."
+            }
+          ]
+        }
+      ],
+      "description": "Harry Nguyen’s research in computational biology, critical care forecasting and machine learning on small devices."
+    },
+    "publications": {
+      "title": "Publications & presentations",
+      "label": "Publications",
+      "sections": [
+        {
+          "heading": "Published conference abstract",
+          "items": [
+            {
+              "title": "DEAD-Box Helicase 41 (DDX41) as a Candidate Driver of Podocyte Injury",
+              "url": "https://www.asn-online.org/education/kidneyweek/2026/program-abstract.aspx?controlId=4558147",
+              "text": "Minh Hieu Nguyen, Najeong Kim, Darshan Jadhav, and Agustin Gonzalez-Vicente for the Kidney Precision Medicine Project.",
+              "date": "ASN Kidney Week · TH-PO0342 · October 2026"
+            }
+          ]
+        },
+        {
+          "heading": "Manuscripts in progress",
+          "items": [
+            {
+              "title": "Sharp Conditional Uncertainty on Graphs",
+              "authors": "Minh Hieu Nguyen.",
+              "text": "Spectral bounds, algebraic exceptions, and stability in recovering a quantity when two coordinates are hidden."
+            },
+            {
+              "title": "Multi-Horizon Organ Dysfunction Forecasting for Prognostic Enrichment in Critical Care",
+              "authors": "Minh Hieu Nguyen and Joshua Pickard.",
+              "text": "An investigation of multi-horizon organ dysfunction forecasting and its utility for prognostic enrichment in critical care clinical trials, evaluated across multiple healthcare systems.",
+              "url": "forecasting.html"
+            }
+          ]
+        },
+        {
+          "heading": "Selected posters & research presentations",
+          "items": [
+            {
+              "title": "DEAD-box helicase 41 (DDX41) Upregulation in Degenerative Podocyte Population",
+              "date": "CWRU Intersections Symposium · December 2026 · Poster"
+            },
+            {
+              "title": "Multi-Horizon Forecasting of Organ-Specific Sepsis Deterioration for Prognostic Enrichment of Clinical Trial Cohorts",
+              "date": "ABRCMS · Seattle · November 2026 · Poster"
+            },
+            {
+              "title": "PRISM: Personalized Risk-Integrated Sepsis Monitor",
+              "date": "Broad Institute Symposium · July 2026 · Poster"
+            },
+            {
+              "title": "VNNBio: Axiomatically Fair Pathway Attribution via Visible Neural Networks for Interpretable Genomics",
+              "date": "CWRU Intersections Symposium · April 2026 · Poster"
+            }
+          ]
+        }
+      ],
+      "description": "Conference abstracts, posters, presentations and manuscripts in progress by Harry Nguyen."
+    },
+    "questions": {
+      "title": "Questions I think about",
+      "label": "Questions",
+      "sections": [
+        {
+          "heading": "How little information do we need for reliable prediction?",
+          "text": "Imagine following a patient in intensive care. If a measurement is expensive or rarely taken, how much accuracy do we lose by leaving it out? I’m interested in which observations actually change a forecast.",
+          "example": "forecasting"
+        },
+        {
+          "heading": "What are the fundamental computational limits of learning?",
+          "text": "On a microcontroller, the model, its working memory, and the data it uses all compete for space. When is it worth spending more time reusing a small set of weights, and when do we need a bigger model?",
+          "example": "loom"
+        },
+        {
+          "heading": "Can we recover hidden structure from incomplete observations?",
+          "text": "Suppose two folded sheets look identical from one side but need different moves to unfold. What extra measurement would tell us which move to make?",
+          "example": "uncrumple"
+        }
+      ],
+      "description": "How much information do predictions need? Harry Nguyen explores learning under computational limits and recovering hidden structure."
+    },
+    "projects": {
+      "title": "Things I build",
+      "label": "Projects",
+      "sections": [
+        {
+          "heading": "Tropical",
+          "summary": "lets me switch between AI coding agents in one terminal.",
+          "note": "tropical"
+        },
+        {
+          "heading": "UNCRUMPLE",
+          "summary": "asks how to unfold a crumpled sheet of paper.",
+          "note": "uncrumple"
+        },
+        {
+          "heading": "ICU forecasting",
+          "note": "forecasting"
+        },
+        {
+          "heading": "LOOM",
+          "note": "loom"
+        },
+        {
+          "heading": "Pharm-JEPA",
+          "note": "pharm-jepa"
+        }
+      ],
+      "description": "Five research notes with interactive examples on paper folding, forecasting, language models, treatment effects and developer tools."
+    },
+    "personal": {
+      "title": "Personal corner",
+      "label": "Personal",
+      "sections": [
+        {
+          "heading": "Books & coffee",
+          "text": "I’d pair a cup of coffee with Introduction to Tropical Geometry by Diane Maclagan and Bernd Sturmfels. In tropical arithmetic, taking the minimum plays the role of addition, and ordinary addition takes the place of multiplication."
+        },
+        {
+          "heading": "Music & Rust",
+          "text": "Sometimes listening to music turns into a programming project. I’ve been building a native SoundCloud client in Rust and tinkering with a music player for the iPhone."
+        },
+        {
+          "heading": "Odds & ends",
+          "text": "Bit Runner is a little browser game I worked on where you steer a ball, dodge blocks, and jump over gaps. The whole game fits in 1,023 bytes. Apparently I like small memory budgets even in my spare time."
+        }
+      ],
+      "description": "Harry Nguyen on books, coffee, music, Rust and making a browser game in 1,023 bytes."
+    }
+  }
+}

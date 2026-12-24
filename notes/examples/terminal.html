@@ -1,0 +1,26 @@
+<div class="screen">
+  <p>Tropical &nbsp; / &nbsp; simulated session</p>
+  <p data-banner>Claude Code · Default effort · Ask first</p>
+  <p>› Test clamp(x, 0, 10).</p>
+  <p class="task">Saved example<br>clamp(12, 0, 10) returns 10.</p>
+  <p data-log>Codex → Claude Code · context continued</p>
+  <p>› Continue with three assertions.</p>
+  <pre>assert clamp(-2, 0, 10) == 0
+assert clamp(5, 0, 10) == 5
+assert clamp(12, 0, 10) == 10</pre>
+  <p data-answer>Claude Code · waiting for permission to run tests.</p>
+</div>
+<div class="tools" hidden>
+  <div class="terminal-settings">
+    <label>Provider <select name="provider"><option>Codex</option><option>Claude Code</option></select></label>
+    <label>Reasoning effort <select name="effort"><option>Default</option><option>Higher</option></select></label>
+    <label>Execution <select name="permission"><option value="ask">Ask first</option><option value="auto">Automatic</option></select></label>
+  </div>
+  <div class="choices">
+    <button type="button" data-run>Simulate test run</button>
+    <button type="button" data-yes hidden>Allow once</button>
+    <button type="button" data-no hidden>Decline</button>
+    <button type="button" data-reset>Reset</button>
+  </div>
+  <p class="readout" role="status"></p>
+</div>

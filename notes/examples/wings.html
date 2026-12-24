@@ -1,0 +1,13 @@
+<div class="plot">[[two-wings]]</div>
+<div class="tools" hidden>
+  <div class="choices">
+    <label>Trace a route
+      <select name="route"><option value="around">Around the tip</option><option value="straight">Straight home</option><option value="free">Free angles</option></select>
+    </label>
+    <button type="button" data-contact>Try a collision</button>
+  </div>
+  <label class="track">Route progress <input name="progress" type="range" min="0" max="300" value="0"><span data-progress>0%</span></label>
+  <label class="track">Left flap <input name="a" type="range" min="0" max="179" step="0.01" value="150"><span data-a>150°</span></label>
+  <label class="track">Right flap <input name="b" type="range" min="0" max="179" step="0.01" value="150"><span data-b>150°</span></label>
+  <p class="readout" role="status"></p>
+</div>

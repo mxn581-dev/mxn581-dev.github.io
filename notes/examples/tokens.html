@@ -1,0 +1,19 @@
+<div class="lexicon">
+  <ol aria-label="Four equally likely sentences">
+    <li>The red fox runs</li><li>The red kite flies</li>
+    <li>The blue bird sings</li><li>The blue boat floats</li>
+  </ol>
+</div>
+<div class="strips">
+  <p>One token at a time</p>
+  <div data-ar><span>The</span><b>red</b><i>?</i><i>?</i></div>
+  <p>One parallel pass</p>
+  <div data-par><span>The</span><b>red</b><b>fox</b><b>runs</b></div>
+</div>
+<p class="key">Olive = visible prefix · Underline = hidden targets shown for reference · ? = later step</p>
+<p class="gloss">Now combine every possible choice at each hidden position independently. How many completed lines belong to the list?</p>
+<div class="combinations"><span>One at a time <b data-chain>4 of 4</b></span><span>Parallel <b data-independent>4 of 32</b></span></div>
+<div class="tools" hidden>
+  <label class="track">Words revealed <input name="prefix" type="range" min="1" max="3" value="1"><span data-count>1</span></label>
+  <p class="readout" role="status"></p>
+</div>

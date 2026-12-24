@@ -1,0 +1,21 @@
+title = "UNCRUMPLE"
+category = "Computational origami"
+status = "Independent research · Unpublished working notes"
+art = "crane.webp"
+question = "Can unfolding a sheet of paper require folding it a little more first?"
+why = "Imagine a robot flattening a sheet. A tempting rule is to reject any move that makes a crease sharper. If the robot gets stuck, how can we tell whether the sheet is trapped or the rule is too strict?"
+example = "A stiff rectangle has a tapered flap on each side. Both begin at 150°. Flat is 0°. Try opening them together, then follow the detour. Watch the left angle while the right one falls."
+method = "Each point is one pair of angles. For angles from 0° up to but excluding 180° the two flaps can meet only inside a triangle defined by a + 2b ≥ 360° and 2a + b ≥ 360°. Within that triangle, contact occurs exactly when the following expression is nonnegative."
+equation = "H = 4 cos((a − b)/2) + 5 cos((a + b)/2)"
+explanation = "The taper matters. At one exit edge, one flap reaches its tip. To clear it, the other must reach less than a quarter of its length there. This requires 2 cos(a/2) < ¼. The other exit swaps the two angles."
+finding = "Every continuous escape from this start takes at least one fold strictly past 2 arccos(⅛), about 165.64°. Yet the route through (166°, 122°) and (166°, 0°) makes a² + b² decrease all the way. A move can worsen one angle while improving the whole configuration."
+limit = "This calculation assumes rigid, zero-thickness panels with a nonconvex outline and no touching. I don’t know whether the same obstruction exists for a convex outline. I make no claim of novelty."
+reading = "My UNCRUMPLE notes on monotonic recovery and geometric obstructions, §M7. The repository is private. The illustration uses the contact condition above."
+links = [
+ ["Steven LaValle · Planning Algorithms, chapter 4 on configuration space", "https://lavalle.pl/planning/node123.html"],
+]
+[[figures]]
+id = "wings"
+label = "Two ways home"
+kind = "Idealized geometry"
+caption = "The dashed diagonal crosses the hatched contact region from about 143.13° down to 120°. The solid line clears its right tip with the left fold at 166°. A clear point alone says nothing about the path taken to reach it."

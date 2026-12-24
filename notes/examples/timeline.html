@@ -1,0 +1,20 @@
+<svg viewBox="0 0 360 101" role="img" aria-labelledby="timeline-title">
+  <title id="timeline-title">At ICU hour 6 the score is 1, up from 0 at admission. Future scores are hidden.</title>
+  <path class="ink" d="M13 56Q151 55 347 56l-7 -4m7 4-7 4"/>
+  <g text-anchor="middle">
+    <text x="47" y="84">Hour 0</text><text x="141" y="84">6 h</text><text x="235" y="84">12 h</text><text x="324" y="84">Later</text>
+    <g data-points><text x="47" y="40">Score 0</text><text x="141" y="40">Score 1</text><text x="235" y="40">?</text><text x="324" y="40">?</text></g>
+    <path class="ink" d="M47 51v10M141 51v10M235 51v10M324 51v10"/>
+    <g data-now transform="translate(141 0)"><text y="15" class="red">now</text><circle cy="56" r="6" class="pin"/></g>
+  </g>
+</svg>
+<div class="tools" hidden>
+  <label>Forecast from <select name="hour"><option value="0">Admission</option><option value="1" selected>Hour 6</option><option value="2">Hour 12</option></select></label>
+</div>
+<p class="gloss">Illustrative chance of a recorded kidney score ≥ 2</p>
+<div class="bars">
+  <div><span>Next 6 h</span><meter min="0" max="100" value="8" aria-label="Next six hours"></meter><b>8%</b></div>
+  <div><span>Next 24 h</span><meter min="0" max="100" value="24" aria-label="Next 24 hours"></meter><b>24%</b></div>
+  <div><span>Next 72 h</span><meter min="0" max="100" value="40" aria-label="Next 72 hours"></meter><b>40%</b></div>
+</div>
+<p class="readout" role="status">Only hours 0 and 6 are visible. The 24-hour window ends at hour 30.</p>

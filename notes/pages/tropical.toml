@@ -1,0 +1,21 @@
+title = "Tropical"
+category = "Open-source software · Developer tooling"
+status = "Active development · Rust"
+art = "ferris.webp"
+question = "Can I switch coding agents halfway through a task without starting over?"
+why = "I might have a function, two boundary cases and a half-finished conversation when a provider pauses. The next agent needs those details. I also want to know what it has permission to do."
+example = "The task is to test a function that clips a number to the interval from 0 to 10. Keep the task in view while you change providers, choose an effort preference and decide whether to allow a simulated test run."
+method = "A saved conversation carries the task between providers. The selected provider determines which model options are available. Reasoning effort and execution permission answer different questions. One concerns the work spent on a response. The other concerns what the agent may run."
+finding = "My Linux project notes record live tasks and two-way handoffs between Codex and Claude Code. Antigravity support was experimental and Qwen Code support was partial."
+limit = "The example replays a fixed task locally. The menu labels describe choices in this illustration. Provider options vary, and a successful handoff does not establish identical behavior across agents."
+reading = "Tropical is written in Rust and distributed under the MIT license. The provider notes describe the support available in the repository."
+links = [
+ ["Tropical · Source on GitHub", "https://github.com/mxn581-dev/Tropical"],
+ ["Supported providers", "https://github.com/mxn581-dev/Tropical#supported-providers"],
+ ["Original simulated handoff capture", "notebook/tropical-handoff.webp"]
+]
+[[figures]]
+id = "terminal"
+label = "Pass the same task along"
+kind = "Offline simulation · No commands are executed"
+caption = "The effort choices are illustrative. The saved task stays the same after a handoff. The original capture shows Claude continuing from Codex and checking −2, 5 and 12. The assertions cover both limits and one value inside the interval."
